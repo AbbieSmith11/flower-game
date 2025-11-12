@@ -1,5 +1,6 @@
 // import React from "react";
+import Button from '../../components/Button/Button';
 
 export default function Homepage() {
-  return <p>homepage!</p>;
+  return <Button label="flower game" variant="secondary" icon={true} iconEnd={true}></Button>;
 }
